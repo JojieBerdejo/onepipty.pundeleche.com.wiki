@@ -5,3 +5,5 @@
 *Mark Christian Alba
 *Jojie Delfin Berdejo
 *Enrei Paul Ledesma
+
+Push local changes to the remote
